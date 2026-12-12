@@ -224,7 +224,7 @@
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python - 1,578 hrs 18 mins
+        Python - 1,578 hrs 19 mins
       </text>
     </g>
   
@@ -266,7 +266,7 @@
     <g transform="translate(230, 100)">
       <circle cx="5" cy="6" r="5" fill="#cb171e" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        YAML - 41 hrs 44 mins
+        YAML - 41 hrs 56 mins
       </text>
     </g>
   
